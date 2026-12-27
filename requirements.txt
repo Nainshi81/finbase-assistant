@@ -5,3 +5,4 @@ fastembed
 google-genai
 pymupdf
 python-dotenv
+groq
