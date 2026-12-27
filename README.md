@@ -39,5 +39,13 @@ returns `{"answer": "...", "sources": [{"id", "document", "page", "section", "te
 ## Limitations
 Some tables split across pages extract imperfectly. English only. Chat history is kept in the browser.
 
-## Deployment URL
-_add here_
+## Live Demo
+[FinBase Support Assistant](https://finbase-assistant-d5u3.onrender.com/)
+
+## Evaluation Results
+
+- Document Hit@5: 16/16
+- Document MRR: 1.00
+- Answer Keyword Check: 14/16
+- Citation from Expected File: 12/16
+- Correct Abstention: 4/4
