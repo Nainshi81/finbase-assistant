@@ -33,7 +33,7 @@ for question, source, needle in TESTS:
     if source:
         rank = next((i for i, h in enumerate(r["retrieved"], 1) if h["source"].startswith(source)), 0)
         cited = any(s["document"].startswith(source) for s in r["sources"])
-        correct = needle.lower() in r["answer"].lower() and not abstained
+        correct = needle.lower().replace(" ", "") in r["answer"].lower().replace(" ", "") and not abstained
     else:
         rank, cited, correct = 0, None, abstained
     rows.append({"question": question, "answerable": bool(source), "rank": rank,

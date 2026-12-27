@@ -1,5 +1,6 @@
 """FinBase support assistant: retrieval + grounded answer + citations."""
 import os, re
+import unicodedata
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
@@ -33,7 +34,7 @@ class Ask(BaseModel):
 
 def llm(prompt, system=None):
     global client
-    client = client or Groq(timeout=30)        # reads GROQ_API_KEY
+    client = client or Groq(timeout=30)
     messages = [{"role": "system", "content": system}] if system else []
     messages.append({"role": "user", "content": prompt})
     for i, model in enumerate(MODELS):
@@ -41,7 +42,9 @@ def llm(prompt, system=None):
             r = client.chat.completions.create(model=model, messages=messages,
                                                temperature=0, reasoning_effort="low")
             text = r.choices[0].message.content.strip()
-            return text.replace("\u3010", "[").replace("\u3011", "]")   # normalise citation brackets
+            text = unicodedata.normalize("NFKC", text).replace("**", "")
+            text = text.replace("\u3010", "[").replace("\u3011", "]")
+            return re.sub(r"\[(\d+)†[^\]]*\]", r"[\1]", text)
         except Exception as e:
             print(model, "failed:", e)
             if i == len(MODELS) - 1:
