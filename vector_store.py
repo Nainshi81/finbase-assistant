@@ -55,6 +55,7 @@ def bm25(question, docs):
 
 def search(question, k=4):
     """Hybrid search: merge vector and keyword rankings (reciprocal rank fusion)."""
+    question = re.sub(r"\bFDs?\b", "fixed deposit (FD)", question, flags=re.I)
     col = client.get_collection("finbase")
     data = col.get(include=["documents", "metadatas"])
     ids, docs, metas = data["ids"], data["documents"], data["metadatas"]

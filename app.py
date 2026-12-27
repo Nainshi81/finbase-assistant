@@ -53,7 +53,7 @@ def answer(question, history=()):
         past = "\n".join(f"Q: {t.question}\nA: {t.answer}" for t in history[-3:])
         query = llm(f"{past}\nFollow-up: {question}\nRewrite the follow-up as one standalone "
                     "question. If it is already standalone, repeat it. Output only the question.")
-    hits = search(query, k=5)
+    hits = search(query, k=8)
     context = "\n\n".join(f"[{i}] {h['source']}, {h['section']}\n{h['text']}"
                           for i, h in enumerate(hits, 1))
     text = llm(f"Context:\n{context}\n\nQuestion: {query}", RULES)
