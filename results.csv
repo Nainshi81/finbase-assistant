@@ -1,0 +1,21 @@
+question,answerable,rank,cited,correct,answer
+What is the minimum fixed deposit amount?,True,1,True,True,"The minimum amount required to open a Fixed Deposit is ₹1,000 per booking[4]."
+What rate does a senior citizen get on a 1 year FD?,True,1,True,True,A senior citizen receives an interest rate of 8.00% per annum on a 1‑year Fixed Deposit[1][3].
+What is the penalty for breaking an FD early?,True,1,True,False,"The penalty is a deduction of 1.00 % from the contracted interest rate for the period the Fixed Deposit actually remained open; if the FD is closed within 7 days of booking, no interest is payable [1][2]."
+Can I trade bitcoin on FinBase?,True,1,False,True,"FinBase does not offer cryptocurrency trading, including Bitcoin. FinBase explicitly states that it does NOT provide cryptocurrency trading, Bitcoin/Ethereum wallets, or virtual digital asset exchange facilities[2†L1-L4]."
+How long until a failed UPI payment is returned?,True,1,True,True,A failed UPI payment is automatically reversed and credited back to your account within **T+2 business days** (where T is the transaction date) [1][2].
+What is my UPI limit right after changing my PIN?,True,1,True,True,"Your UPI limit is capped at ₹5,000 for the first 24 hours after you reset your PIN[1][2]."
+Can I cancel a completed UPI payment?,True,1,True,True,No. UPI transactions are instant and irrevocable once completed; you cannot cancel a completed payment[1].
+What cashback does the Neo card give?,True,1,True,True,"The FinBase Neo Credit Card provides a flat 1.0% unlimited cashback on all eligible retail POS and online e‑commerce transactions (fuel purchases, wallet reloads, cash withdrawals and government utility payments are excluded)[1]."
+Is there a minimum balance in the savings account?,True,1,True,True,The FinBase Digital Savings Account has a zero‑balance structure with no Minimum Average Balance (MAB) requirement and no penalty for maintaining a zero balance[1][2].
+What interest do I earn on savings above 10 lakh?,True,1,True,True,You earn 7.00% per annum on the portion of your savings balance that exceeds ₹10 lakh [1][2].
+What does a physical debit card cost?,True,1,False,True,A physical debit card can be ordered via the app for a one‑time issuance fee of **₹199 + GST**[1†L1-L2][3†L4-L5].
+What do I pay to close my loan after 18 months?,True,1,True,False,You will be charged 3 % of the outstanding principal balance plus 18 % GST for foreclosing the loan after 18 months [1][3].
+What is the stamp duty on a personal loan?,True,1,True,True,"The stamp duty (state stamp duty for e‑mandate registration) is charged at ₹150 to ₹350 per loan [1] and, more generally, disbursal stamp duty and e‑mandate registration fees range from ₹150 to ₹400 depending on the state of execution [2]."
+Which documents are accepted for KYC?,True,1,False,True,"FinBase accepts the following five Officially Valid Documents for KYC: Aadhaar Card, PAN Card, Indian Passport, Driving License, and Voter ID Card[1†L1-L5][2†L1-L2]"
+What are the Video KYC timings?,True,1,False,True,Video KYC agents are available Monday through Saturday from 9:00 AM to 8:00 PM IST (closed on national holidays)[1†L1-L3][2†L1-L2]
+I reported fraud after 5 days. What is my liability?,True,1,True,True,"If fraud is reported after 5 calendar days, the liability is limited to the lower of ₹5,000 or the transaction value [2]."
+Does FinBase offer a 30-year home loan?,False,0,,True,I couldn't find this in the FinBase knowledge base.
+What is today's gold price?,False,0,,True,I couldn't find this in the FinBase knowledge base.
+Do you offer car insurance?,False,0,,True,I couldn't find this in the FinBase knowledge base.
+Who is the CEO of FinBase?,False,0,,True,I couldn't find this in the FinBase knowledge base.
